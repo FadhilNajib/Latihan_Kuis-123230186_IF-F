@@ -1,18 +1,22 @@
 import 'package:flutter/material.dart';
+import 'package:latihan_kuis_a/models/movie_model.dart';
+import 'package:latihan_kuis_a/screen/movie_screen.dart';
 
-class MovieListPage extends StatelessWidget {
-  const MovieListPage({super.key});
+class MovieListPage extends StatefulWidget {
+  const MovieListPage({super.key, required this.username});
+  final String username;
 
   @override
+  State<MovieListPage> createState() => _MovielListPageState();
+}
+
+class _MovielListPageState extends State<MovieListPage> {
+  @override
   Widget build(BuildContext context) {
-    /*
-      implementasikan widget untuk menampilkan list movie yang sudah diambil dari dummy data
-        - gunakan ListView.builder untuk menampilkan list movie
-        - setiap item movie ditampilkan menggunakan Card widget yang berisi judul movie dan poster movie
-        - ketika item movie ditekan, navigasikan ke halaman MovieDetailPage dengan membawa data movie yang dipilih
-        
-    
-     */
-    return const Placeholder();
+    return Scaffold(
+      appBar: AppBar(title: Text("welcome, ${widget.username} !" )),
+      body: 
+      const MovieScreen(),
+    );
   }
 }
