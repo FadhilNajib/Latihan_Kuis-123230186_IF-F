@@ -1,3 +1,1 @@
-# latihan_kuis_a
-
-A new Flutter project.
+Latihan Kuis 123230186 IF-F 
